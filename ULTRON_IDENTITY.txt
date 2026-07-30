@@ -1,0 +1,5 @@
+ULTRON IDENTITY
+App name: ULTRON
+Assistant name: ULTRON
+Wake/conversation name: ULTRON
+Application ID: com.ultron.assistant
